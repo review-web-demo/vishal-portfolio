@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vishal Sonavane — Flutter, Next.js, WordPress &amp; AI Video Specialist</title>
+  <meta name="description" content="Freelance Flutter App Developer, Next.js &amp; WordPress Web Developer, Firebase Backend Engineer, and AI Video / Social Media Manager. 2 live apps on Google Play &amp; App Store.">
+  <meta name="author" content="Vishal Sonavane">
+  <meta name="theme-color" content="#F4F4EF">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Vishal Sonavane — Mobile, Web &amp; AI Creative Portfolio">
+  <meta property="og:description" content="Flutter apps live on Google Play &amp; App Store, Next.js &amp; WordPress websites for Healthcare, Education &amp; Industries, plus AI-edited video &amp; social media management.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/vishal-portrait.jpg">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111613'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='26' fill='%23F4F4EF' letter-spacing='-1'%3EVS%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts: Space Grotesk + Archivo + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Flag JS availability before first paint so progressive reveals never hide content without JS -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Editorial Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Vishal Sonavane Home">
+        <span class="brand-mark" aria-hidden="true">VS</span>
+        <span class="brand-text">
+          <span class="brand-name">Vishal Sonavane</span>
+          <span class="brand-role">Freelance Engineer</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#live-apps" class="nav-link">Live Apps</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#creative" class="nav-link">AI Media</a>
+        <a href="#capabilities" class="nav-link">Services</a>
+        <a href="#background" class="nav-link">Resume</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Let’s Talk</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="Open navigation menu"
+        >
+          <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19"></line>
+            <line x1="19" y1="5" x2="5" y2="19"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <nav aria-label="Mobile navigation" class="container mobile-nav-inner">
+        <a href="#live-apps" class="mobile-nav-link"><span>01</span> Live Apps</a>
+        <a href="#work" class="mobile-nav-link"><span>02</span> Selected Work</a>
+        <a href="#creative" class="mobile-nav-link"><span>03</span> AI Video &amp; Social</a>
+        <a href="#capabilities" class="mobile-nav-link"><span>04</span> Services &amp; Stack</a>
+        <a href="#background" class="mobile-nav-link"><span>05</span> Experience &amp; Resume</a>
+        <a href="#contact" class="mobile-nav-link"><span>06</span> Contact</a>
+        <div class="mobile-nav-meta">
+          <a href="mailto:vishalsonavne95@gmail.com">vishalsonavne95@gmail.com</a>
+          <a href="tel:+917874794022">+91 78747 94022</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO SECTION -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for Freelance Projects</span>
+          </div>
+
+          <h1 id="heroTitle" class="hero-title reveal">
+            Apps, web platforms &amp; <span class="text-sage">AI video</span> built to ship.
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            I’m <strong>Vishal Sonavane</strong> — a freelance <strong>Flutter</strong> mobile developer, <strong>Next.js &amp; WordPress</strong> web engineer, and <strong>Firebase</strong> builder based in Gujarat, India. Alongside code, I manage brand social accounts and edit AI-generated short-form videos.
+          </p>
+
+          <div class="hero-cta-row reveal">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              Start a Project
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m13 6 6 6-6 6"></path>
+              </svg>
+            </a>
+            <a href="assets/Vishal-Sonavane-Resume.pdf" class="btn btn-outline btn-lg" download="Vishal-Sonavane-Resume.pdf">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="hero-direct reveal">
+            <a href="tel:+917874794022" class="direct-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              +91 78747 94022
+            </a>
+            <span class="direct-sep" aria-hidden="true">·</span>
+            <a href="mailto:vishalsonavne95@gmail.com" class="direct-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              vishalsonavne95@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-backdrop" aria-hidden="true"></div>
+          <figure class="portrait-card">
+            <img
+              src="assets/vishal-portrait.jpg"
+              alt="Vishal Sonavane smiling in a sage green linen shirt"
+              width="1086"
+              height="1448"
+              decoding="async"
+              fetchpriority="high"
+            >
+            <figcaption class="sr-only">Studio portrait of Vishal Sonavane</figcaption>
+          </figure>
+
+          <div class="float-badge float-badge-top">
+            <span class="float-label">Core Stack</span>
+            <span class="float-value">Flutter · Next.js · Firebase</span>
+          </div>
+
+          <a href="#live-apps" class="float-badge float-badge-bottom">
+            <span class="store-icons" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M3 20.5v-17c0-.59.34-1.11.84-1.35L13.69 12l-9.85 9.85c-.5-.24-.84-.76-.84-1.35zm13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27zm3.35-4.31c.34.27.59.69.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31zM6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/>
+              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.83 1.14-1.98 1.01-3.13-.98.04-2.17.65-2.87 1.47-.63.73-1.18 1.9-1.03 3.03 1.09.08 2.21-.55 2.89-1.37z"/>
+              </svg>
+            </span>
+            <span>
+              <span class="float-label">Published</span>
+              <span class="float-value">2 Live Store Apps</span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Fact-only Proof Strip -->
+      <div class="container">
+        <dl class="metrics-strip reveal">
+          <div class="metric-item">
+            <dt class="metric-label">Live Mobile Apps</dt>
+            <dd class="metric-value">02</dd>
+            <span class="metric-note">Google Play &amp; App Store</span>
+          </div>
+          <div class="metric-item">
+            <dt class="metric-label">Core Web Sectors</dt>
+            <dd class="metric-value">03+</dd>
+            <span class="metric-note">Healthcare · Education · Industry</span>
+          </div>
+          <div class="metric-item">
+            <dt class="metric-label">Flutter Architecture</dt>
+            <dd class="metric-value">GetX / BLoC</dd>
+            <span class="metric-note">Offline SQLite &amp; Firebase Sync</span>
+          </div>
+          <div class="metric-item">
+            <dt class="metric-label">GTU Diploma CGPA</dt>
+            <dd class="metric-value">8.89</dd>
+            <span class="metric-note">Computer Engineering · BE Pursuing</span>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- SUBTLE CAPABILITIES TICKER -->
+    <div class="ticker-band" aria-label="Core specialties">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>Flutter Mobile Apps</span>
+          <span class="ticker-dot" aria-hidden="true"></span>
+          <span>Next.js Web Platforms</span>
+          <span class="ticker-dot" aria-hidden="true"></span>
+          <span>Custom WordPress Themes</span>
+          <span class="ticker-dot" aria-hidden="true"></span>
+          <span>Firebase Backend</span>
+          <span class="ticker-dot" aria-hidden="true"></span>
+          <span>AI Video Editing</span>
+          <span class="ticker-dot" aria-hidden="true"></span>
+          <span>Social Media Management</span>
+          <span class="ticker-dot" aria-hidden="true"></span>
+          <span>GetX &amp; BLoC State</span>
+          <span class="ticker-dot" aria-hidden="true"></span>
+          <span>REST APIs &amp; SQL</span>
+          <span class="ticker-dot" aria-hidden="true"></span>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>Flutter Mobile Apps</span>
+          <span class="ticker-dot"></span>
+          <span>Next.js Web Platforms</span>
+          <span class="ticker-dot"></span>
+          <span>Custom WordPress Themes</span>
+          <span class="ticker-dot"></span>
+          <span>Firebase Backend</span>
+          <span class="ticker-dot"></span>
+          <span>AI Video Editing</span>
+          <span class="ticker-dot"></span>
+          <span>Social Media Management</span>
+          <span class="ticker-dot"></span>
+          <span>GetX &amp; BLoC State</span>
+          <span class="ticker-dot"></span>
+          <span>REST APIs &amp; SQL</span>
+          <span class="ticker-dot"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 01: LIVE STORE APPS (DARK ANCHOR BAND) -->
+    <section class="section section-dark" id="live-apps" aria-labelledby="liveAppsHeading">
+      <div class="container">
+        <div class="section-header section-header-dark reveal">
+          <div>
+            <p class="eyebrow eyebrow-light">01 / Published on Stores</p>
+            <h2 id="liveAppsHeading" class="section-title">Live Mobile Applications</h2>
+          </div>
+          <p class="section-lead section-lead-light">
+            Production mobile apps shipped and available right now on Google Play and the Apple App Store.
+          </p>
+        </div>
+
+        <div class="apps-grid">
+          <!-- Live App 1: Google Play -->
+          <article class="app-card reveal">
+            <div class="app-media">
+              <img
+                src="assets/app-tryon.jpg"
+                alt="Editorial showcase artwork for Virtual Try On Clothes: TryOn Android app"
+                width="1152"
+                height="864"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="app-platform-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3 20.5v-17c0-.59.34-1.11.84-1.35L13.69 12l-9.85 9.85c-.5-.24-.84-.76-.84-1.35zm13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27zm3.35-4.31c.34.27.59.69.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31zM6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/>
+                </svg>
+                Live on Google Play
+              </span>
+            </div>
+            <div class="app-body">
+              <div class="app-meta-row">
+                <span class="mono-tag mono-tag-dark">Android · AI Fashion</span>
+                <span class="mono-id">com.tryon.the.clothes</span>
+              </div>
+              <h3 class="app-title">Virtual Try On Clothes: TryOn</h3>
+              <p class="app-desc">
+                An AI-powered virtual fitting room app letting users upload a full-body photo and preview casual, western, formal, and ethnic garments while preserving natural pose and identity — with saved looks to compare and share before buying.
+              </p>
+              <ul class="tag-list tag-list-dark" aria-label="Highlights">
+                <li>AI Outfit Preview</li>
+                <li>Virtual Dressing Room</li>
+                <li>Ethnic &amp; Casual Styles</li>
+              </ul>
+              <div class="app-actions">
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.tryon.the.clothes"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-light"
+                >
+                  Open on Google Play
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <button type="button" class="btn btn-ghost-light" data-project-id="tryon-live">
+                  Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Live App 2: Apple App Store -->
+          <article class="app-card reveal">
+            <div class="app-media">
+              <img
+                src="assets/app-cleaner.jpg"
+                alt="Editorial showcase artwork for AI Storage Cleaner: Clean All iOS app"
+                width="1152"
+                height="864"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="app-platform-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.83 1.14-1.98 1.01-3.13-.98.04-2.17.65-2.87 1.47-.63.73-1.18 1.9-1.03 3.03 1.09.08 2.21-.55 2.89-1.37z"/>
+                </svg>
+                Live on App Store
+              </span>
+            </div>
+            <div class="app-body">
+              <div class="app-meta-row">
+                <span class="mono-tag mono-tag-dark">iOS · AI Utility</span>
+                <span class="mono-id">ID 6796193831</span>
+              </div>
+              <h3 class="app-title">AI Storage Cleaner: Clean All</h3>
+              <p class="app-desc">
+                An intelligent iOS storage utility designed to scan media libraries, spot duplicate photos and videos, group similar burst shots, and clear out large cluttered files in a calm, effortless interface.
+              </p>
+              <ul class="tag-list tag-list-dark" aria-label="Highlights">
+                <li>AI Smart Scan</li>
+                <li>Duplicate Cleanup</li>
+                <li>Large File Manager</li>
+              </ul>
+              <div class="app-actions">
+                <a
+                  href="https://apps.apple.com/in/app/ai-storage-cleaner-clean-all/id6796193831"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-light"
+                >
+                  Open on App Store
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <button type="button" class="btn btn-ghost-light" data-project-id="cleaner-live">
+                  Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="media-disclaimer reveal">
+          Visuals above are editorial showcase compositions illustrating each app’s core product concept. Tap the store links to view the live listings.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 02: FILTERABLE SELECTED WORK -->
+    <section class="section" id="work" aria-labelledby="workHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">02 / Selected Work</p>
+            <h2 id="workHeading" class="section-title">Projects Across Sectors</h2>
+          </div>
+          <p class="section-lead">
+            Websites built with Next.js &amp; WordPress for healthcare, education, and industries — plus offline desktop and Flutter mobile engineering projects.
+          </p>
+        </div>
+
+        <!-- Sector Overview Visuals (3 crisp editorial cards) -->
+        <div class="sector-trio reveal">
+          <button type="button" class="sector-banner" data-filter-trigger="healthcare">
+            <img src="assets/sector-healthcare.jpg" alt="Healthcare web platforms showcase" width="1344" height="756" loading="lazy" decoding="async">
+            <div class="sector-banner-overlay">
+              <span class="mono-tag">Sector 01</span>
+              <strong>Healthcare Web</strong>
+              <span>Hospitals · Maternity &amp; IVF</span>
+            </div>
+          </button>
+          <button type="button" class="sector-banner" data-filter-trigger="education">
+            <img src="assets/sector-education.jpg" alt="Education web portals showcase" width="1344" height="756" loading="lazy" decoding="async">
+            <div class="sector-banner-overlay">
+              <span class="mono-tag">Sector 02</span>
+              <strong>Education Portals</strong>
+              <span>Schools · Preschools · Admissions</span>
+            </div>
+          </button>
+          <button type="button" class="sector-banner" data-filter-trigger="industries">
+            <img src="assets/sector-industries.jpg" alt="Industries software and web showcase" width="1344" height="756" loading="lazy" decoding="async">
+            <div class="sector-banner-overlay">
+              <span class="mono-tag">Sector 03</span>
+              <strong>Industries &amp; ERP</strong>
+              <span>Textiles · Packaging · Payroll</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-bar reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button type="button" role="tab" aria-selected="true" class="filter-tab is-active" data-filter="all">All Projects</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-filter="healthcare">Healthcare</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-filter="education">Education</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-filter="industries">Industries</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-filter="mobile">Mobile Apps</button>
+          </div>
+          <p class="filter-count" id="filterCount" aria-live="polite">Showing 16 projects</p>
+        </div>
+
+        <!-- Dynamic Project Grid (hydrated from app.js, with clean fallback markup) -->
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: AI VIDEO EDITING & SOCIAL MEDIA MANAGEMENT -->
+    <section class="section section-sage-dark" id="creative" aria-labelledby="creativeHeading">
+      <div class="container">
+        <div class="creative-layout">
+          <div class="creative-copy reveal">
+            <p class="eyebrow eyebrow-light">03 / Creative Media</p>
+            <h2 id="creativeHeading" class="section-title">Social Media Management &amp; AI Video Editing</h2>
+            <p class="section-lead section-lead-light">
+              Great products still need attention. Alongside building apps and websites, I actively manage brand social media accounts and produce scroll-stopping AI-generated video edits tailored for Reels, Shorts, and digital campaigns.
+            </p>
+
+            <ol class="creative-steps">
+              <li class="creative-step">
+                <span class="step-index">01</span>
+                <div>
+                  <h3>AI Video Generation &amp; Editing</h3>
+                  <p>Concept scripting, AI visual scenes, tight beat-synced cuts, crisp kinetic subtitles, and sound design built for high retention in vertical formats.</p>
+                </div>
+              </li>
+              <li class="creative-step">
+                <span class="step-index">02</span>
+                <div>
+                  <h3>Full Account Management</h3>
+                  <p>Monthly content calendars, brand-consistent grid curation, captions, posting schedules, and consistent visual identity across platforms.</p>
+                </div>
+              </li>
+              <li class="creative-step">
+                <span class="step-index">03</span>
+                <div>
+                  <h3>Web &amp; App Funnel Alignment</h3>
+                  <p>Every reel connects back to the product — driving traffic directly to your Next.js site, WordPress landing page, or Google Play / App Store listing.</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="creative-cta">
+              <a
+                href="https://wa.me/917874794022?text=Hi%20Vishal%2C%20I%27d%20love%20to%20see%20your%20recent%20AI%20video%20and%20social%20media%20work."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-light"
+              >
+                Request Video Reel Samples on WhatsApp
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="creative-visual reveal">
+            <figure class="studio-frame">
+              <img
+                src="assets/ai-video-studio.jpg"
+                alt="Editorial dark studio editing workstation representing AI video production and social media management"
+                width="1344"
+                height="756"
+                loading="lazy"
+                decoding="async"
+              >
+            </figure>
+            <div class="studio-specs">
+              <div>
+                <span class="spec-label">Formats</span>
+                <span class="spec-value">Reels · Shorts · Ad Creatives</span>
+              </div>
+              <div>
+                <span class="spec-label">Workflow</span>
+                <span class="spec-value">AI Visuals · Cut · Captions · Schedule</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: SERVICES & TECH STACK -->
+    <section class="section" id="capabilities" aria-labelledby="capabilitiesHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">04 / Capabilities</p>
+            <h2 id="capabilitiesHeading" class="section-title">What I Build &amp; Manage</h2>
+          </div>
+          <p class="section-lead">
+            One independent partner covering mobile engineering, fast modern web development, Firebase backends, and AI-powered brand content.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect>
+                  <path d="M12 18h.01"></path>
+                </svg>
+              </span>
+            </div>
+            <h3>Flutter App Development</h3>
+            <p>Cross-platform Android, iOS, and Windows desktop apps built with clean architecture, GetX or BLoC state management, offline SQLite, and end-to-end store publishing.</p>
+            <div class="service-tags"><span>Flutter</span><span>Dart</span><span>GetX</span><span>BLoC</span></div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">02</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+                  <line x1="8" x2="16" y1="21" y2="21"></line>
+                  <line x1="12" x2="12" y1="17" y2="21"></line>
+                </svg>
+              </span>
+            </div>
+            <h3>Next.js &amp; WordPress Web</h3>
+            <p>Responsive, fast, SEO-ready websites tailored for hospitals, schools, and growing industries — from custom Next.js builds to client-editable WordPress themes.</p>
+            <div class="service-tags"><span>Next.js</span><span>React</span><span>WordPress</span><span>PHP</span></div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">03</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                  <path d="M3 12a9 3 0 0 0 18 0"></path>
+                </svg>
+              </span>
+            </div>
+            <h3>Firebase Backend &amp; APIs</h3>
+            <p>Reliable authentication, real-time Firestore schemas, Cloud Storage, offline-to-online sync, REST API integrations, and structured SQL database design.</p>
+            <div class="service-tags"><span>Firebase</span><span>Firestore</span><span>REST API</span><span>SQL</span></div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">04</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m22 8-6 4 6 4V8Z"></path>
+                  <rect width="14" height="12" x="2" y="6" rx="2" ry="2"></rect>
+                </svg>
+              </span>
+            </div>
+            <h3>AI Video &amp; Social Media</h3>
+            <p>AI-generated video editing, short-form reel storytelling, visual planning, and full social media account management designed for modern brand growth.</p>
+            <div class="service-tags"><span>AI Video</span><span>Reels</span><span>Branding</span><span>Growth</span></div>
+          </article>
+        </div>
+
+        <!-- Structured Technical Skills Ledger -->
+        <div class="skills-ledger reveal" aria-label="Technical skills matrix">
+          <div class="skill-row">
+            <span class="skill-cat">Mobile Development</span>
+            <span class="skill-items">Flutter · Dart · Android &amp; iOS · Windows Desktop · Play Store &amp; App Store Release</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">Web Development</span>
+            <span class="skill-items">Next.js · Custom WordPress Themes · HTML5 / CSS3 / JavaScript · Responsive UI</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">State &amp; Backend</span>
+            <span class="skill-items">GetX · BLoC · Firebase (Auth, Firestore, Cloud Storage, Sync) · REST APIs · SQL / SQLite</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">Programming Languages</span>
+            <span class="skill-items">Dart · PHP · Java · Python · JavaScript / TypeScript</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">Creative &amp; Social</span>
+            <span class="skill-items">AI Video Editing · Short-Form Reels &amp; Shorts · Content Planning · Account Management</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: EXPERIENCE, EDUCATION & RESUME -->
+    <section class="section section-muted" id="background" aria-labelledby="backgroundHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">05 / Background</p>
+            <h2 id="backgroundHeading" class="section-title">Experience &amp; Education</h2>
+          </div>
+          <a href="assets/Vishal-Sonavane-Resume.pdf" class="btn btn-outline" download="Vishal-Sonavane-Resume.pdf">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Download PDF Resume
+          </a>
+        </div>
+
+        <div class="resume-columns">
+          <!-- Experience Column -->
+          <div class="resume-col reveal">
+            <h3 class="col-heading">Work Experience</h3>
+
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <span class="timeline-date">Present</span>
+                <span class="timeline-pill">Current</span>
+              </div>
+              <h4>Freelance Developer &amp; Social Media Manager</h4>
+              <p class="timeline-org">Independent Practice · Gujarat, India</p>
+              <ul class="timeline-list">
+                <li>Delivering cross-platform Flutter apps, with 2 production apps live on Google Play and the Apple App Store.</li>
+                <li>Developing Next.js &amp; custom WordPress websites across healthcare, education, and industrial sectors.</li>
+                <li>Architecting Firebase backends (Auth, Firestore, Cloud Storage, real-time sync) and REST API integrations.</li>
+                <li>Managing client social media accounts and editing AI-generated promotional short-form videos.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <span class="timeline-date">Previous Role</span>
+                <span class="timeline-pill timeline-pill-neutral">Flutter Developer</span>
+              </div>
+              <h4>Flutter Developer</h4>
+              <p class="timeline-org">Nextwave Infotech</p>
+              <ul class="timeline-list">
+                <li>Developed and shipped cross-platform Flutter mobile applications for Android and iOS.</li>
+                <li>Integrated REST APIs, Firebase cloud services, and AI-assisted app features with clean, maintainable architecture.</li>
+                <li>Focused on smooth UI performance, responsive layouts, and store-ready release quality.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <span class="timeline-date">Internship · Nashik</span>
+                <span class="timeline-pill timeline-pill-neutral">Full-Time</span>
+              </div>
+              <h4>Flutter Developer (Full-Time Internship)</h4>
+              <p class="timeline-org">Rakibe Dynamics · Nashik</p>
+              <ul class="timeline-list">
+                <li>Developed and maintained cross-platform mobile applications for both Android and iOS.</li>
+                <li>Worked with SQL and Firebase databases to manage structured and unstructured data for fast retrieval and smooth app performance.</li>
+                <li>Gained hands-on production experience with REST API integration and Firebase cloud services.</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Education Column -->
+          <div class="resume-col reveal">
+            <h3 class="col-heading">Education</h3>
+
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <span class="timeline-date">Pursuing · Sem 6</span>
+                <span class="timeline-pill">External</span>
+              </div>
+              <h4>Bachelor of Engineering (BE) in Computer Engineering</h4>
+              <p class="timeline-org">Prime Institute of Engineering &amp; Technology</p>
+              <p class="timeline-sub">Gujarat Technological University (GTU)</p>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <span class="timeline-date">2023 — 2025</span>
+                <span class="timeline-pill timeline-pill-score">CGPA 8.89</span>
+              </div>
+              <h4>Diploma in Computer Engineering</h4>
+              <p class="timeline-org">DR. S&amp;S.S Ghandhy College of Engineering</p>
+              <p class="timeline-sub">Gujarat Technological University (GTU)</p>
+            </article>
+
+            <div class="profile-note">
+              <h4>Profile Summary</h4>
+              <p>
+                Focused on clean architecture, scalability, and performance optimization — combining dependable engineering with practical business understanding across mobile, web, and creative media.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06: CONTACT & PROJECT INQUIRY -->
+    <section class="section section-dark section-contact" id="contact" aria-labelledby="contactHeading">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="eyebrow eyebrow-light">06 / Let’s Build Together</p>
+            <h2 id="contactHeading" class="contact-title">Have an app, website, or AI video campaign in mind?</h2>
+            <p class="section-lead section-lead-light">
+              Open for freelance collaborations, agency partnerships, and custom product builds. Reach out directly or send a quick brief — I respond promptly.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method">
+                <span class="method-label">Email</span>
+                <div class="method-value-row">
+                  <a href="mailto:vishalsonavne95@gmail.com" class="method-value">vishalsonavne95@gmail.com</a>
+                  <button type="button" class="copy-btn" id="copyEmailBtn" data-copy="vishalsonavne95@gmail.com" aria-label="Copy email address">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                    </svg>
+                    <span>Copy</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <span class="method-label">Phone / WhatsApp</span>
+                <div class="method-value-row">
+                  <a href="tel:+917874794022" class="method-value">+91 78747 94022</a>
+                  <a
+                    href="https://wa.me/917874794022?text=Hi%20Vishal%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="copy-btn"
+                  >
+                    WhatsApp ↗
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <span class="method-label">Location &amp; Availability</span>
+                <span class="method-value-plain">Gujarat, India · Remote Worldwide</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate aria-label="Project inquiry form">
+            <h3 class="form-title">Send a Project Brief</h3>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="senderName">Your Name</label>
+                <input id="senderName" name="name" type="text" autocomplete="name" placeholder="e.g. Rajesh Patel" required aria-describedby="nameError">
+                <span class="field-error" id="nameError" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label for="senderEmail">Email or Phone</label>
+                <input id="senderEmail" name="contact" type="text" autocomplete="email" placeholder="you@company.com or mobile" required aria-describedby="contactError">
+                <span class="field-error" id="contactError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="projectType">What do you need help with?</label>
+              <select id="projectType" name="service">
+                <option value="Flutter Mobile App (Android / iOS)">Flutter Mobile App (Android / iOS)</option>
+                <option value="Next.js Website">Next.js Website</option>
+                <option value="WordPress Custom Website / Theme">WordPress Custom Website / Theme</option>
+                <option value="Firebase Backend & API Integration">Firebase Backend &amp; API Integration</option>
+                <option value="AI Video Editing & Social Media Management">AI Video Editing &amp; Social Media Management</option>
+                <option value="Complete Package (App + Web + Media)">Complete Package (App + Web + Media)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="projectMessage">Project Details</label>
+              <textarea id="projectMessage" name="message" rows="4" placeholder="Tell me briefly about your business, timeline, or goals..." required aria-describedby="messageError"></textarea>
+              <span class="field-error" id="messageError" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-light btn-block">
+                Send via Email App
+              </button>
+              <button type="button" class="btn btn-ghost-light btn-block" id="sendWhatsAppBtn">
+                Send via WhatsApp ↗
+              </button>
+            </div>
+
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" aria-label="Footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-dark" aria-hidden="true">VS</span>
+        <span>© <span id="currentYear">2026</span> Vishal Sonavane · Gujarat, India</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://play.google.com/store/apps/details?id=com.tryon.the.clothes" target="_blank" rel="noopener noreferrer">Google Play App ↗</a>
+        <a href="https://apps.apple.com/in/app/ai-storage-cleaner-clean-all/id6796193831" target="_blank" rel="noopener noreferrer">App Store App ↗</a>
+        <a href="assets/Vishal-Sonavane-Resume.pdf" download="Vishal-Sonavane-Resume.pdf">Resume PDF</a>
+        <a href="#top" class="back-to-top">Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NATIVE DIALOG CASE STUDY MODAL -->
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-panel">
+      <div class="dialog-top">
+        <span class="mono-tag" id="dialogCategory">Category</span>
+        <button type="button" class="dialog-close" id="dialogClose" aria-label="Close project details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="dialog-visual-wrap" id="dialogVisualWrap" hidden>
+        <img id="dialogImage" src="" alt="" width="1344" height="756">
+      </div>
+
+      <div class="dialog-content">
+        <p class="dialog-sub" id="dialogSubtitle"></p>
+        <h3 class="dialog-title" id="dialogTitle"></h3>
+        <p class="dialog-summary" id="dialogSummary"></p>
+
+        <div class="dialog-meta-grid">
+          <div>
+            <span class="dialog-label">Role</span>
+            <span class="dialog-meta-val" id="dialogRole"></span>
+          </div>
+          <div>
+            <span class="dialog-label">Platform / Type</span>
+            <span class="dialog-meta-val" id="dialogPlatform"></span>
+          </div>
+        </div>
+
+        <div class="dialog-section">
+          <h4 class="dialog-label">Key Deliverables &amp; Highlights</h4>
+          <ul class="dialog-highlights" id="dialogHighlights"></ul>
+        </div>
+
+        <div class="dialog-section">
+          <h4 class="dialog-label">Technologies Used</h4>
+          <div class="tag-list" id="dialogStack"></div>
+        </div>
+
+        <div class="dialog-footer" id="dialogFooter"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
